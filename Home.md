@@ -1,0 +1,3 @@
+Welcome to the dildo-McQueen- wiki!
+
+Dildo McQueen est un produit très simple au fond c'est une application qui rend l'utile à l'agréable, je m'explique: disont que une femme cherche du wi-fii avec son cellulaire et bien dildo McQueen fait vibrer de plus en plus selon le nombre de bars et si la femme se le met dans la culotte et bien voilà pourquoi le dildo dans dildo McQueen...
